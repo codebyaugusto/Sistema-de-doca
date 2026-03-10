@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tela da Portaria - Docas</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="portaria.js" defer></script>
+</head>
+<body>
+  <main class="painel-portaria">
+    <header class="topo">
+      <h1>Portaria - Docas Liberadas</h1>
+      <p>Atualizacao automatica em tempo real</p>
+      <a href="index.html" class="link-portaria">Voltar para Admin</a>
+    </header>
+
+    <section class="resumo" aria-label="Resumo de docas">
+      <article class="info livre">
+        <span>Docas livres</span>
+        <strong id="livres">0</strong>
+      </article>
+      <article class="info ocupada">
+        <span>Docas ocupadas</span>
+        <strong id="ocupadas">0</strong>
+      </article>
+      <article class="info total">
+        <span>Total</span>
+        <strong id="total">0</strong>
+      </article>
+    </section>
+
+    <section id="gridPortaria" class="grid-portaria" aria-label="Docas"></section>
+
+    <section class="panel" aria-label="Registro da portaria">
+      <div class="panel-header">
+        <h2 class="panel-title">Registro da Portaria</h2>
+        <span class="badge yellow">Enviar ao Admin</span>
+      </div>
+      <form class="form-grid" id="portariaForm">
+        <div>
+          <label for="docaPortaria">Doca</label>
+          <select id="docaPortaria">
+            <option>Selecionar</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+          </select>
+        </div>
+        <div>
+          <label for="empresaPortaria">Empresa</label>
+          <input id="empresaPortaria" type="text" placeholder="Nome da empresa" required>
+        </div>
+        <div>
+          <label for="cargaPortaria">Carga</label>
+          <input id="cargaPortaria" type="text" placeholder="Tipo de carga" required>
+        </div>
+        <div>
+          <label for="placaPortaria">Placa do motorista</label>
+          <input id="placaPortaria" type="text" placeholder="ABC1D23" required>
+        </div>
+        <div class="full actions">
+          <button type="reset" class="btn-secondary">Limpar</button>
+          <button type="submit">Enviar</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="lista-livres">
+      <h2>Docas liberadas agora</h2>
+      <p id="docasLivresTexto">-</p>
+    </section>
+  </main>
+</body>
+</html>
+

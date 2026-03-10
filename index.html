@@ -1,0 +1,45 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administracao</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+        <main class="container">
+            <header class="header">
+                <h1>Sistema de Docas Liberadas - Administracao</h1>
+                 <p>Clique no status para iniciar o tempo e mudar a cor.</p>
+                <a href="porta.html" class="link-portaria">Abrir tela da portaria</a>
+            </header>
+
+        <section class="sumary" aria-label="resumo-do patio">
+            <article class="sumary-card free">
+                <h2>Livre</h2>
+                <strong id="countLivre">0</strong>
+            </article>
+            <article class="sumary-card delay">
+                <h2>Em Liberação</h2>
+                <strong id="countLiberacao">0</strong>
+            </article>
+            <article class="sumary-card total">
+                <h2>Ocupado</h2>
+                <strong id="countOcupado">0</strong>
+            </article>
+        </section>
+
+    <section class="config" aria-label="Acoes gerais">
+      <button id="resetPortaria" type="button" class="btn-secondary">Limpar dados da portaria</button>
+      <button id="resetGeral" type="button" class="danger">Reset geral</button>
+    </section>
+
+    <section class="dock-grid" id="dockGrid" aria-label="Grade de docas"></section>
+
+    </main>
+</body>
+</html>
+
+
+
